@@ -8,7 +8,7 @@ You can also include images in this folder and reference them in the markdown. E
 -->
 
 ## How it works
-
+Input a value and it will be displayed in base-10
 Explain how your project works
 
 ## How to test
