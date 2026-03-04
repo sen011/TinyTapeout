@@ -12,9 +12,11 @@ Input a value and it will be displayed in base-10
 Explain how your project works
 
 ## How to test
+One value on at a time
 
 Explain how to use your project
 
 ## External hardware
+Seven segment display
 
 List external hardware used in your project (e.g. PMOD, LED display, etc), if any
